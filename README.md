@@ -26,5 +26,6 @@
 * [Shields.io](http://shields.io/) - Quality metadata badges for open source projects.
 * [Snyk](https://snyk.io/docs/snyk-badge/) - Security vulnerability badges for open source dependencies.
 * [Stability Badges](https://github.com/badges/stability-badges) - A set of SVG badges to mark your modules with the Node stability index.
+* [terminal-shields](https://terminal-shields.vercel.app) - Terminal-style Shields.io alternative: static and live badges for GitHub, npm, PyPI, Docker and more, with Simple Icons logos.
 * [Travis CI](https://docs.travis-ci.com/user/status-images/) - Travis CI Status Badge.
 * [Version Badge](https://badge.fury.io/) - Version Badge for npm, Ruby, Python, Bower, GitHub, NuGet, PHP, CocoaPods, Perl, PGXN.
