@@ -27,4 +27,5 @@
 * [Snyk](https://snyk.io/docs/snyk-badge/) - Security vulnerability badges for open source dependencies.
 * [Stability Badges](https://github.com/badges/stability-badges) - A set of SVG badges to mark your modules with the Node stability index.
 * [Travis CI](https://docs.travis-ci.com/user/status-images/) - Travis CI Status Badge.
+* [trendingrepo.net](https://trendingrepo.net/badges) - Trending rank, award and star history badges for any GitHub repository, with auto dark/light mode.
 * [Version Badge](https://badge.fury.io/) - Version Badge for npm, Ruby, Python, Bower, GitHub, NuGet, PHP, CocoaPods, Perl, PGXN.
